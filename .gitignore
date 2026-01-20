@@ -1,0 +1,52 @@
+# Auto-generated .gitignore for types: Node, Go
+# Node.js
+node_modules/
+dist/
+build/
+out/
+.next/
+.nuxt/
+.output/
+.vuepress/dist
+.cache/
+coverage/
+.turbo/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.DS_Store
+thumbs.db
+# Go
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with 'go test -c'
+*.test
+
+# Output of the go coverage tool, specifically when used with LiteIDE
+*.out
+
+# Project-specific bin/
+bin/
+
+# Dependency directories (remove the comment below to include it)
+vendor/
+
+# Go workspace file
+go.work
+
+# Env
+.env
+.DS_Store
+thumbs.db
